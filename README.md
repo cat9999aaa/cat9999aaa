@@ -1,58 +1,30 @@
-![header](./header.svg)
+![DASHEN LAB：大神像素机库，黑紫色硬件实验台](./assets/hangar-banner.svg)
 
-<br>
+# 大神像素机库 · DASHEN LAB
 
-```
-  CODENAME   :  AI最严厉的父亲
-  HANDLE     :  @dashen_wang  ·  dashen.wang
-  DIVISION   :  Architecture / Automation / AI Engineering
-  RESEARCH   :  AI · System Design · Human Behavior Patterns
-  INVESTMENT :  Equities & Crypto Speculation
-  LOCATION   :  Technical World [PERMANENT]  ·  Emotional World [TRANSIT]
-  CLEARANCE  :  ████████████  LEVEL-S
-```
+**AI 最严厉的父亲。** 我做本地 AI、老设备改造和多 Agent 工作流。机器能开机不算数，能连续出活、换个人也能复现，才值得写进档案。
 
-<br>
+[像素机库](https://dashen.wang) · [X / @dashen_wang](https://x.com/dashen_wang) · [GitHub 项目](https://github.com/cat9999aaa?tab=repositories)
 
-<div align="center">
+## 01 / 先逛这个
 
+### [2026~2027 可以收藏的冷门算力地图！](https://github.com/cat9999aaa/awesome-niche-compute)
 
-[![](https://img.shields.io/badge/-dashen.wang-000?style=flat-square&logo=firefoxbrowser&logoColor=fff)](https://dashen.wang)&nbsp;&nbsp;
-[![](https://img.shields.io/badge/-@dashen__wang-000?style=flat-square&logo=x&logoColor=fff)](https://x.com/dashen_wang)&nbsp;&nbsp;
-[![](https://img.shields.io/badge/-cat9999sss-000?style=flat-square&logo=wechat&logoColor=fff)](https://dashen.wang)
+从退役矿卡 CMP 170HX、AMD MAX+ 395 到 DGX Spark。按设备查推理引擎、社区入口和公开实测，再按任务选本地生图、视频、数字人和 3D 路线。中、英、日、韩四语。
 
-</div>
+## 02 / 实验台
 
-<br>
+| 台位 | 在查什么 |
+| :--- | :--- |
+| **170HX / 矿卡再就业** | 解锁后的显存到底能用多少；系统识别、真实负载、长期稳定分开验。 |
+| **MAX+ 395 / 单机优先** | CPU、GPU、NPU 各能干什么；区分实测、社区结果和纸面峰值。 |
+| **DGX Spark / 多机对照** | 统一内存能装多大、多个节点何时有用；容量能叠不等于单路加速。 |
+| **AIGC / 从生成到交付** | 不只看渲染截图：看成片、可编辑源文件，以及第二台机器能否重开。 |
 
----
+## 03 / 做事方式
 
-`AI Engineering` &nbsp;`System Architecture` &nbsp;`LLM Integration` &nbsp;`Automation` &nbsp;`Python` &nbsp;`Claude API` &nbsp;`PBN & SEO` &nbsp;`Crypto`
+- **本地优先。** 能在设备上处理的素材，就不为了一次实验往外传。
+- **先交付，再报参数。** 真实任务先跑一遍，再报首字延迟、吞吐、显存和失败条件。
+- **Agent 可以分工，验收不能外包。** 谁负责、谁审核、证据在哪，写清楚再上线。
 
----
-
-```
-  01  连路过的母狗都会撩一下的 AI 工程师
-  02  把复杂拆开，把混乱整理成能落地的结构
-  03  研究 AI 不研究情怀，研究架构不研究 PPT
-  04  投机但不赌命
-  05  内容方向：AI，工具，自动化，投机逻辑
-  06  常驻技术世界，偶尔经过情绪地
-```
-
----
-
-```
-  MAGI SYSTEM  //  CONSENSUS PROTOCOL
-
-  MELCHIOR  ·  APPROVED  ██████████
-  BALTHASAR ·  APPROVED  ██████████
-  CASPER    ·  APPROVED  ██████████
-
-  VERDICT: EXECUTE
-```
-
-<div align="center">
-<sub>YOU ARE (NOT) ALONE.</sub>
-</div>
-
+<sub>OPEN TSC / 慢慢把冷门硬件变成能干活的机器。</sub>
